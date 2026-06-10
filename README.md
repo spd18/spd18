@@ -1,14 +1,11 @@
 # 💫 About Me:
-I am a Data Analyst and IT Technical Support professional with hands-on experience across data analytics, business reporting, technical support, quality assurance, and digital platform administration. Currently, I work at Westgate Honda as a Data Analyst & Website Administrator / IT Technical Support, where I support both operational analytics and day-to-day technical operations across Sales, Service, Marketing, and Operations teams.
+Data Analyst with hands-on experience across data analytics, business reporting and digital platform administration. Currently, I work at Westgate Honda as a Data Analyst where I support operational analytics across Sales, Service, Marketing, and Operations teams.
 
-My work involves consolidating and analyzing multi-source datasets using Python, SQL, Excel, Power BI, and Google Sheets to support KPI tracking, reporting accuracy, process optimization, and business decision-making. I regularly perform data cleaning, validation, dashboard development, root cause analysis, and NLP-based sentiment analysis on customer feedback to generate actionable insights and improve operational efficiency.
-
-Alongside analytics, I provide Level 1 IT Technical Support by troubleshooting hardware, software, Windows OS, Microsoft 365, website, system-access, and workflow-related issues. I support end users through remote, on-site, phone, and email assistance while also managing user access controls, software configuration, QA testing, WordPress administration, SEO integrations, and vendor coordination to maintain reliable business operations.
+My work involves consolidating and analyzing multi-source datasets using Python, SQL, Excel, Power BI, and Google Sheets to support KPI tracking, reporting accuracy, process optimization and business decision-making. I regularly perform data cleaning, validation, dashboard development, root cause analysis, and NLP-based sentiment analysis on customer feedback to generate actionable insights and improve operational efficiency.
 
 In addition to industry experience, I have a strong academic and research background, including an IEEE/ACIS conference-accepted research paper focused on applied machine learning and attention monitoring systems. I have also completed projects involving customer segmentation, API-based data extraction and transformation, data anonymization, QA automation testing, and full-stack web application development.
 
-I am actively seeking opportunities in Data Analytics, Business Intelligence, IT Support, or Technical Support roles where I can contribute strong analytical thinking, technical troubleshooting, problem-solving, and cross-functional collaboration skills.
-
+I am actively seeking opportunities in Data Analytics domain where I can contribute strong analytical thinking, problem-solving, and cross-functional collaboration skills.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/parth-sathiya/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/SathiyaParth) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:parthsathiya.ca@gmail.com) 
